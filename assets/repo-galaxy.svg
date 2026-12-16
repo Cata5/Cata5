@@ -1020,7 +1020,7 @@
 <text x="36" y="114" font-size="9" fill="#6b73b8">Each star is a repository; private ones are hollow rings, left unnamed.</text>
 <text x="36" y="196" font-size="9" letter-spacing="3" fill="#7c86ff">ARMS</text>
 <circle cx="40" cy="217" r="5" fill="#4B8BBE"/><text x="56" y="220" font-size="11" font-weight="700" fill="#e0e7ff">Python</text><text x="190" y="220" font-size="11" fill="#a5b4fc" text-anchor="end">43%</text>
-<circle cx="40" cy="237" r="5" fill="#3178C6"/><text x="56" y="240" font-size="11" font-weight="700" fill="#e0e7ff">TypeScript</text><text x="190" y="240" font-size="11" fill="#a5b4fc" text-anchor="end">30%</text>
+<circle cx="40" cy="237" r="5" fill="#3178C6"/><text x="56" y="240" font-size="11" font-weight="700" fill="#e0e7ff">TypeScript</text><text x="190" y="240" font-size="11" fill="#a5b4fc" text-anchor="end">31%</text>
 <circle cx="40" cy="257" r="5" fill="#F7DF1E"/><text x="56" y="260" font-size="11" font-weight="700" fill="#e0e7ff">JavaScript</text><text x="190" y="260" font-size="11" fill="#a5b4fc" text-anchor="end">19%</text>
 <circle cx="40" cy="277" r="5" fill="#DEA584"/><text x="56" y="280" font-size="11" font-weight="700" fill="#e0e7ff">Rust</text><text x="190" y="280" font-size="11" fill="#a5b4fc" text-anchor="end">4%</text>
 <circle cx="40" cy="297" r="5" fill="#9B59D0"/><text x="56" y="300" font-size="11" font-weight="700" fill="#e0e7ff">CSS</text><text x="190" y="300" font-size="11" fill="#a5b4fc" text-anchor="end">2%</text>
